@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+Display:wght@500;600;700&display=swap');
 
 :root {
   --bg-main: #10110e;
@@ -14,7 +14,7 @@
   --line-soft: rgba(243, 234, 216, 0.14);
   --shadow-soft: 0 24px 70px rgba(0, 0, 0, 0.34);
   --shadow-card: 0 18px 55px rgba(0, 0, 0, 0.28);
-  --font-heading: 'Fraunces', 'Be Vietnam Pro', ui-serif, Georgia, serif;
+  --font-heading: 'Noto Serif Display', 'Be Vietnam Pro', ui-serif, Georgia, serif;
   --font-body: 'Be Vietnam Pro', Inter, Manrope, system-ui, sans-serif;
   color: var(--cream);
   background: var(--bg-main);
@@ -293,6 +293,11 @@ main {
   transition:
     background 180ms ease,
     color 180ms ease;
+}
+
+.header__drawer .button {
+  color: #14150f;
+  background: var(--cream);
 }
 
 .header__nav a:hover,
@@ -1191,7 +1196,7 @@ main {
     padding: 12px;
     border: 1px solid rgba(243, 234, 216, 0.12);
     border-radius: 24px;
-    background: rgba(11, 12, 10, 0.92);
+    background: #0b0c0a;
     box-shadow: var(--shadow-card);
     backdrop-filter: blur(18px);
     opacity: 0;
@@ -1210,6 +1215,12 @@ main {
 
   .header__drawer a {
     width: 100%;
+  }
+
+  .header__drawer .button {
+    display: inline-flex;
+    margin-top: 6px;
+    color: #14150f;
   }
 
   .intro-section__grid,
@@ -1450,6 +1461,10 @@ main {
 
   .sticky-cta {
     display: grid;
+  }
+
+  body:has(.header.is-menu-open) .sticky-cta {
+    display: none;
   }
 }
 
