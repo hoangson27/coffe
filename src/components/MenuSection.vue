@@ -1,5 +1,5 @@
 <script setup>
-import { menuGroups } from '../data/menuItems';
+import { menuGroups, signatureItems } from '../data/menuItems';
 </script>
 
 <template>
@@ -14,6 +14,14 @@ import { menuGroups } from '../data/menuItems';
         </p>
       </div>
 
+      <div class="menu-section__signature" aria-label="Món gợi ý">
+        <article v-for="item in signatureItems" :key="item.name">
+          <span>Gợi ý</span>
+          <h3>{{ item.name }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+      </div>
+
       <div class="menu-section__grid">
         <article v-for="group in menuGroups" :key="group.title" class="menu-card">
           <div class="menu-card__header">
@@ -22,7 +30,10 @@ import { menuGroups } from '../data/menuItems';
           </div>
           <ul class="menu-card__items">
             <li v-for="item in group.items" :key="item.name">
-              <span>{{ item.name }}</span>
+              <span>
+                {{ item.name }}
+                <em v-if="item.tag">{{ item.tag }}</em>
+              </span>
               <span aria-hidden="true"></span>
               <strong>{{ item.price }}</strong>
             </li>

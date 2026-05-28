@@ -3,12 +3,12 @@ import { cafeImages } from './cafeImages';
 export const seatingOptions = [
   {
     title: 'Góc làm việc',
-    text: 'Yên tĩnh, đủ sáng, phù hợp để mang laptop hoặc đọc sách.',
+    text: 'Yên tĩnh, đủ sáng, phù hợp để mang laptop hoặc đọc sách trong vài giờ.',
     image: cafeImages.indoor,
   },
   {
     title: 'Góc hẹn gặp',
-    text: 'Không gian thoáng, nhiều cây, vừa riêng tư vừa dễ chịu.',
+    text: 'Không gian thoáng, nhiều cây, vừa riêng tư vừa dễ chịu cho những cuộc trò chuyện dài.',
     image: cafeImages.woodCorner,
   },
   {

@@ -1,5 +1,6 @@
 <script setup>
 import { cafeImages } from '../data/cafeImages';
+import { amenityItems } from '../data/experienceItems';
 
 const highlights = ['Không gian xanh', 'Có khu trong nhà và ngoài trời', 'Nhiều góc ngồi riêng tư'];
 </script>
@@ -22,6 +23,9 @@ const highlights = ['Không gian xanh', 'Có khu trong nhà và ngoài trời', 
         <ul class="intro-section__highlights" aria-label="Điểm nổi bật của quán">
           <li v-for="item in highlights" :key="item">{{ item }}</li>
         </ul>
+        <div class="intro-section__amenities" aria-label="Tiện ích tại quán">
+          <span v-for="item in amenityItems" :key="item">{{ item }}</span>
+        </div>
       </div>
     </div>
   </section>

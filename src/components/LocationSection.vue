@@ -1,6 +1,6 @@
 <script setup>
 import { cafeImages } from '../data/cafeImages';
-import { contactInfo } from '../data/contactInfo';
+import { cafeContact, contactInfo } from '../data/contactInfo';
 </script>
 
 <template>
@@ -9,25 +9,34 @@ import { contactInfo } from '../data/contactInfo';
       <div class="location-section__content">
         <p class="eyebrow">Ghé quán</p>
         <h2 id="location-title">Ghé quán khi bạn cần một khoảng xanh</h2>
+        <p>
+          Lưu địa chỉ, rủ một người bạn hoặc ghé một mình trong khung giờ bạn cần yên hơn một chút.
+        </p>
         <dl class="location-section__list">
           <div v-for="item in contactInfo" :key="item.label">
             <dt>{{ item.label }}</dt>
-            <dd>{{ item.value }}</dd>
+            <dd>
+              <a v-if="item.href" :href="item.href" target="_blank" rel="noreferrer">{{ item.value }}</a>
+              <span v-else>{{ item.value }}</span>
+            </dd>
           </div>
         </dl>
         <div class="location-section__actions" aria-label="Liên hệ và chỉ đường">
-          <button class="button" type="button" disabled title="TODO: Google Maps link">
+          <a class="button" :href="cafeContact.mapsUrl" target="_blank" rel="noreferrer">
             Mở Google Maps
-          </button>
-          <button class="button button--ghost" type="button" disabled title="TODO: Hotline hoặc link nhắn tin">
+          </a>
+          <a class="button button--ghost" :href="cafeContact.bookingUrl" target="_blank" rel="noreferrer">
             Nhắn tin đặt bàn
-          </button>
+          </a>
         </div>
       </div>
 
       <figure class="location-section__image">
         <img :src="cafeImages.entrance.src" :alt="cafeImages.entrance.alt" loading="lazy" />
-        <figcaption>Lối vào nhiều cây, gỗ ấm và khoảng sáng vừa đủ.</figcaption>
+        <figcaption>
+          <strong>{{ cafeContact.shortAddress }}</strong>
+          <span>Lối vào nhiều cây, gỗ ấm và khoảng sáng vừa đủ.</span>
+        </figcaption>
       </figure>
     </div>
   </section>

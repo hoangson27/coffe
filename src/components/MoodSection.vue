@@ -1,5 +1,6 @@
 <script setup>
 import { cafeImages } from '../data/cafeImages';
+import { cafeContact } from '../data/contactInfo';
 </script>
 
 <template>
@@ -14,7 +15,9 @@ import { cafeImages } from '../data/cafeImages';
         Không cần quá ồn ào. Chỉ cần một chỗ ngồi vừa đủ xanh, một ly nước quen, và vài phút
         để mọi thứ dịu lại.
       </p>
-      <a class="button button--light" href="#dia-chi">Ghé quán hôm nay</a>
+      <a class="button button--light" :href="cafeContact.bookingUrl" target="_blank" rel="noreferrer">
+        Nhắn tin đặt bàn
+      </a>
     </div>
   </section>
 </template>

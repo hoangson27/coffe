@@ -33,7 +33,7 @@ export const cafeImages = {
   },
   entrance: {
     src: '/images/cafe/09-loi-vao-san-go-cay-xanh.png',
-    alt: 'Lối vào sàn gỗ với cây xanh',
+    alt: 'Lối vào sân gỗ với cây xanh',
   },
   benchCorner: {
     src: '/images/cafe/10-goc-bang-dai-cushion-ngoai-troi.png',

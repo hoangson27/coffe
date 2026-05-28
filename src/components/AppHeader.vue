@@ -1,5 +1,6 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref } from 'vue';
+import { cafeContact } from '../data/contactInfo';
 import { navigationItems } from '../data/navigation';
 
 const isScrolled = ref(false);
@@ -36,7 +37,9 @@ onBeforeUnmount(() => {
       </a>
     </nav>
 
-    <a class="button button--small header__cta" href="#dia-chi">Chỉ đường</a>
+    <a class="button button--small header__cta" :href="cafeContact.mapsUrl" target="_blank" rel="noreferrer">
+      Chỉ đường
+    </a>
 
     <button
       class="header__toggle"
@@ -54,7 +57,9 @@ onBeforeUnmount(() => {
       <a v-for="item in navigationItems" :key="item.href" :href="item.href" @click="closeMenu">
         {{ item.label }}
       </a>
-      <a class="button button--small" href="#dia-chi" @click="closeMenu">Chỉ đường</a>
+      <a class="button button--small" :href="cafeContact.mapsUrl" target="_blank" rel="noreferrer" @click="closeMenu">
+        Chỉ đường
+      </a>
     </div>
   </header>
 </template>

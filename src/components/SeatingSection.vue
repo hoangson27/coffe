@@ -1,6 +1,6 @@
 <script setup>
-import { seatingOptions } from '../data/seatingOptions';
 import { cafeImages } from '../data/cafeImages';
+import { seatingOptions } from '../data/seatingOptions';
 </script>
 
 <template>
