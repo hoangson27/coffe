@@ -49,8 +49,11 @@ onBeforeUnmount(() => {
       aria-label="Mở menu điều hướng"
       @click="isMenuOpen = !isMenuOpen"
     >
-      <span></span>
-      <span></span>
+      <!-- wrapper to keep the visual lines inside the button for responsive layouts -->
+      <span class="header__toggle-lines" aria-hidden="true">
+        <span class="header__toggle-line"></span>
+        <span class="header__toggle-line"></span>
+      </span>
     </button>
 
     <div id="mobile-navigation" class="header__drawer">

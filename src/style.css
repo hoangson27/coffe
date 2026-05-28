@@ -307,6 +307,7 @@ main {
 }
 
 .header__toggle {
+  position: relative;
   display: none;
   width: 44px;
   height: 44px;
@@ -318,8 +319,17 @@ main {
   cursor: pointer;
 }
 
-.header__toggle span {
+.header__toggle-lines {
+  position: relative;
+  display: block;
+  width: 18px;
+  height: 14px;
+}
+
+.header__toggle-line {
   position: absolute;
+  left: 0;
+  display: block;
   width: 18px;
   height: 2px;
   border-radius: 999px;
@@ -327,19 +337,21 @@ main {
   transition: transform 180ms ease;
 }
 
-.header__toggle span:first-child {
-  transform: translateY(-4px);
+.header__toggle-line:first-child {
+  top: 3px;
 }
 
-.header__toggle span:last-child {
-  transform: translateY(4px);
+.header__toggle-line:last-child {
+  bottom: 3px;
 }
 
-.header.is-menu-open .header__toggle span:first-child {
+.header.is-menu-open .header__toggle-line:first-child {
+  top: 6px;
   transform: rotate(42deg);
 }
 
-.header.is-menu-open .header__toggle span:last-child {
+.header.is-menu-open .header__toggle-line:last-child {
+  bottom: 6px;
   transform: rotate(-42deg);
 }
 
